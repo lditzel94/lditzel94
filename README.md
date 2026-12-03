@@ -1,4 +1,4 @@
-<img width="100%" src="./assets/header.svg" alt="Luciano Ditzel — Software Engineer: distributed systems, platform and AI engineering" />
+<img width="100%" src="./assets/header.svg" alt="Luciano Ditzel — Software Engineer: Distributed Systems, Platform and AI Engineering" />
 
 <div align="center">
 
